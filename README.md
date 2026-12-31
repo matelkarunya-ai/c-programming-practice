@@ -1,46 +1,24 @@
 # C Programming Practice
 
-Welcome to my C Programming Practice Repository!
+This repository contains the C programs I have written while learning the C programming language. The source code is organized by topic so that each practical is easy to find.
 
-This repository contains the practical programs and exercises I have completed while learning the C programming language.
+## Topics and practicals
 
-## Topics Covered
-
-- Basic C Programs
-- Conditional Statements
-- Switch Case
-- For Loop
-- While Loop
-- Nested Loops
-- Pattern Printing
-- Fibonacci Series
-- Functions
-- Returning Values from Functions
-- Nested Function Calls
-- Arrays
-- Array Reversal
-
-## Repository Structure
-
-| Folder | Topics |
+| Folder | Practicals |
 |---|---|
-| 01-basic-programs | Basic C programs |
-| 02-loops | For loop, while loop, patterns |
-| 03-conditional-statements | If-else and switch case |
-| 04-functions | Functions and return values |
-| 05-arrays | Array operations |
+| [01-basic-programs](01-basic-programs/) | Number checker |
+| [02-conditional-statements](02-conditional-statements/) | Switch-case day program, switch-case calculator, simple calculator, vowel or consonant |
+| [03-loops](03-loops/) | Multiplication tables, for loop, star pattern, while loop, Fibonacci series |
+| [04-functions](04-functions/) | Basic functions, function arguments, return values, reusable and nested function calls |
+| [05-arrays](05-arrays/) | Reversing an array, two-dimensional array, first and last array elements |
+| [06-in-progress](06-in-progress/) | Value update practical (not completed yet) |
 
-## Tools Used
+## Language and tools
 
-- C Programming Language
-- GCC Compiler
+- C
+- GCC compiler
 - Visual Studio Code
 
-## Learning Goal
+## About this repository
 
-My goal is to strengthen my programming fundamentals through consistent practical exercises and hands-on coding.
-
-This repository will be updated as I learn new concepts and complete more programming exercises.
-
----
-*Learning, Practising and Improving.*
+I am using this repository to keep my practical work organized and track my progress as I learn C. The programs are preserved as learning exercises and may be improved as I gain more experience.
